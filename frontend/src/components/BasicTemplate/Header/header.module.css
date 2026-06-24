@@ -1,0 +1,227 @@
+.base-header{
+    background-color:rgb(255, 255, 255);
+    border-radius: clamp(3rem, 3.5rem, 4rem);
+    border: 1px solid #E4E4E7;
+    height: clamp(3rem, 3.5rem, 4rem);
+    margin: clamp(1rem, 1.5rem, 2rem) clamp(1rem, 1.5rem, 2rem);
+    padding: clamp(0.5rem, 0.7rem, 1rem) clamp(1.8rem, 2.3rem, 2.8rem);
+    display: flex;
+    justify-content:center;
+    align-items: center;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0; 
+    z-index: 1000;
+    display: flex;
+    justify-content: center;
+    box-sizing: border-box;
+}
+
+.full{
+    background-color:rgb(255, 255, 255,0.5);
+}
+
+.half{
+    background-color:rgb(255, 255, 255, 0.5);
+}
+
+.links-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: clamp(15rem, 15.5rem, 16rem);
+}
+
+.header-container {
+    position: relative;
+    width: clamp(86.5rem, 87rem, 87.5rem);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.link{
+    text-decoration: none;
+    font-size: clamp(0.6em, 0.9em, 1.2em)
+}
+
+.halfLink:hover{
+    background-color: #cacbdb
+}
+
+.fullLink:hover{
+    background-color: #dddff4
+}
+
+.fullLink {
+    color: #9EA0AA;
+}
+
+.halfLink {
+    color: #0C122A;
+}
+
+.drones-logo{
+    width: clamp(6rem, 7rem, 8rem);
+    height: clamp(1rem, 1.3rem, 1.6rem);
+    margin-top: clamp(0.2rem, 0.4rem, 0.6rem);
+}
+
+.logo-container {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    justify-content: center;
+}
+
+.action-icons{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: clamp(1rem, 1.5rem, 2rem)
+}
+
+.buy-image{
+    width: clamp(0.8rem, 1.1rem, 1.4rem);
+    height: clamp(0.8rem, 1.1rem, 1.4rem);
+}
+
+.header-profile{
+    width: clamp(0.6rem, 0.9rem, 1.2rem);
+    height: clamp(0.8rem, 1.1rem, 1.4rem);
+}
+
+.cartWrapper {
+    position: relative;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cartBadge {
+    position: absolute;
+    top: -5px;      
+    right: -10px;    
+    background-color: #df1212; 
+    color: white;
+    font-size: 9px;
+    font-weight: 700;
+    height: 18px;
+    min-width: 18px; 
+    padding: 0 4px;
+    border-radius: 100%; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.burgerIcon {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+}
+
+.burgerIcon span {
+    width: 25px;
+    height: 3px;
+    background-color: #0C122A;
+    border-radius: 2px;
+    transition: all 0.3s;
+}
+
+/* Mobile Menu */
+.mobileMenu {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 70%;
+    height: 100vh;
+    background-color: #ffffff;
+    z-index: 999;
+    transition: right 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    padding-top: 80px;
+    box-shadow: -2px 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.mobileMenuOpen {
+    right: 0;
+}
+
+.mobileLink {
+    padding: 20px 30px;
+    text-decoration: none;
+    color: #0C122A;
+    font-size: 16px;
+    font-weight: 500;
+    border-bottom: 1px solid #E4E4E7;
+    transition: background-color 0.3s;
+}
+
+.mobileLink:hover {
+    background-color: #f5f5f5;
+}
+
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 998;
+}
+
+@media (max-width: 768px) {
+    .base-header {
+        margin: 1rem;
+        padding: 0.5rem 1.5rem;
+        height: 3.5rem;
+    }
+    .header-container {
+        width: 100%;
+        max-width: 100%;
+        padding: 0; 
+    }
+    .links-container {
+        display: none;
+    }
+    .logo-container {
+        position: static;
+        transform: none;
+        left: auto;
+    }
+    .drones-logo {
+        width: 5rem;
+        height: 1rem;
+    }
+    .action-icons {
+        gap: 1rem;
+    }
+    .buy-image {
+        width: 1.2rem;
+        height: 1.2rem;
+    }
+    .header-profile {
+        width: 1rem;
+        height: 1.2rem;
+    }
+    .cartBadge {
+        font-size: 8px;
+        height: 16px;
+        min-width: 16px;
+        top: -6px;
+        right: -8px;
+    }
+    .burgerIcon {
+        display: flex;
+    }
+}

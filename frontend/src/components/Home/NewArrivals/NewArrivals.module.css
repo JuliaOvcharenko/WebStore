@@ -1,0 +1,45 @@
+
+
+.section {
+    width: 100%;
+    padding: clamp(2rem, 5vh, 5rem) 20px clamp(5rem, 10vh, 10rem);
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: clamp(5rem, 12vh, 10rem);
+    font-family: 'GT Walsheim Pro', sans-serif;
+}
+
+.section-title {
+    color: #CDD5DD;
+    font-weight: 700;
+    text-transform: uppercase;
+    text-align: center;
+    margin: 0;
+    margin-bottom: 2rem;
+    font-size: calc(1.59vw + 2.82vh);
+}
+
+.grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: clamp(1.5rem, 2vw, 3rem);
+    width: 100%;
+    max-width: 1440px;
+}
+
+@media (max-width: 1000px) {
+    .section{
+        margin-top: clamp(2rem, 15vh, 3.2rem);
+    }
+    .grid{
+        margin-top: clamp(2rem, 15vh, 3.5rem);
+        gap: clamp(1.5rem, 15vw, 4rem);
+    }
+    .section-title{
+        font-size: clamp(2rem, 15vw, 2.5rem);
+        margin-bottom: clamp(-3rem, 15vh, -5rem);
+    }
+}

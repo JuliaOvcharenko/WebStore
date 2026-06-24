@@ -1,0 +1,243 @@
+.pageContainer{
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    width: 100%;
+    max-width: 2440px;   
+    margin: 0 auto; 
+    padding: 
+        0rem 
+        clamp(1vw, 1.5vw, 1.7vw) 
+        clamp(4vw, 10vw, 10vw); 
+    min-height: 100vh;
+    align-items:center
+}
+
+.mainText{
+    font-size: clamp(2rem, 2.5rem, 3rem);
+    font-weight: 900;
+    color: #CDD5DD;
+    letter-spacing: 3%
+}
+
+.ourContactsContainer{
+    width: clamp(29.5rem, 30rem, 30.5rem);
+    display: flex;
+    gap: clamp(2rem, 2.5rem, 3rem);
+    flex-direction: column
+}
+
+.contactWithUsContainer{
+    width: clamp(29.5rem, 30rem, 30.5rem);
+    display: flex;
+    gap: clamp(2rem, 2.5rem, 3rem);
+    flex-direction: column
+}
+
+.ourContactsText{
+    font-weight: 500;
+    font-size: clamp(0.8rem, 1.3rem, 1.6rem);
+    color: #0C122A;
+}
+
+.contactsContainer{
+    display: grid;
+    width: 100%;
+    margin: 0 auto; 
+    padding: 
+        clamp(3.5vw, 4vw, 4.5vw)  
+        clamp(1vw, 1.5vw, 1.7vw);
+    grid-template-columns: 1fr 1fr;
+}
+
+.contactsBlock{
+    display: flex;
+    gap: clamp(1rem, 1.5rem, 2rem);
+    flex-direction: column;
+}
+
+.infoMiniBlock{
+    display: flex;
+    gap: clamp(0.2rem, 0.7rem, 1.2rem);
+    align-items: center;
+}
+
+.contactsText{
+    color: #6D717F;
+    font-size: 16px;
+}
+
+.icon{
+    width: clamp(0.5rem, 1rem, 1.5rem);
+    height: clamp(0.5rem, 1rem, 1.5rem);
+}
+
+.email{
+     height: clamp(0.2rem, 0.7rem, 1.2rem);
+}
+
+.socialMediaBlock{
+    display: flex;
+    gap: clamp(1rem, 1.5rem, 2rem);
+    justify-content:space-between;
+    flex-direction: column;
+}
+
+.socialMediaIcons{
+    display: flex;
+    justify-content:space-between;
+    width: clamp(7.8rem, 8.3rem, 8.8rem)
+}
+
+.inputsContainer{
+    display: flex;
+    gap: clamp(0.5rem, 1rem, 1.5rem);
+    justify-content:space-between;
+    flex-direction: column;
+}
+
+.fieldError{
+    padding-top: clamp(0.5rem, 0.7rem, 1rem);
+    color: red;
+    font-size: clamp(0.5rem, 0.7rem, 1rem)
+}
+
+.errorMessage{
+    color: red;
+    font-size: clamp(0.5rem, 0.7rem, 1rem)
+}
+
+.successMessage{
+    color: #a9b1b8;
+    font-size: clamp(0.5rem, 0.7rem, 1rem)
+}
+
+.buttonConfirm{
+    background-color: #0C122A;
+    width: clamp(7.5rem, 8rem, 8.5rem);
+    height: clamp(2rem, 2.5rem, 3rem);
+    color: white;
+    cursor: pointer;
+    border-radius: 100px;
+    font-size: clamp(0.2rem, 0.7rem, 1.2rem);
+    letter-spacing: 9%
+}
+
+
+
+
+
+
+
+
+
+@media (max-width: 768px) {
+    .pageContainer {
+        padding: 0 4vw 12vw;
+    }
+
+    .mainText {
+        font-size: 1.75rem;
+        text-align: center;
+    }
+
+    .contactsContainer {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+        padding: 6vw 4vw;
+    }
+
+    .ourContactsContainer,
+    .contactWithUsContainer {
+        width: 100%;
+        gap: 1.5rem;
+    }
+
+    .ourContactsText {
+        font-size: 1rem;
+    }
+
+    .contactsText {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 480px) {
+    .pageContainer {
+        padding: 0 5vw 16vw;
+        align-items: stretch;
+        padding-top: clamp(4rem, 4.5rem, 5rem); 
+    }
+
+    .mainText {
+        font-size: 1.9rem;
+        text-align: center;
+        letter-spacing: 0.02em;
+    }
+
+    .ourContactsContainer,
+    .contactWithUsContainer {
+        width: 100%;
+        gap: 1.2rem;
+    }
+
+    .ourContactsText {
+        font-size: 0.9rem;
+    }
+
+    .contactsContainer {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+        padding: 8vw 5vw;
+    }
+
+    .contactsBlock {
+        gap: 1rem;
+    }
+
+    .infoMiniBlock {
+        gap: 0.5rem;
+    }
+
+    .contactsText {
+        font-size: 13px;
+    }
+
+    .icon {
+        width: 1rem;
+        height: 1rem;
+        flex-shrink: 0;
+    }
+
+    .email {
+        height: 0.65rem;
+        flex-shrink: 0;
+    }
+
+    .socialMediaBlock {
+        gap: 1rem;
+    }
+
+    .socialMediaIcons {
+        width: 8rem;
+    }
+
+    .inputsContainer {
+        gap: 0.75rem;
+    }
+
+    .fieldError,
+    .errorMessage,
+    .successMessage {
+        font-size: 0.7rem;
+        padding-top: 0.4rem;
+    }
+
+    .buttonConfirm {
+        width: 100%;
+        height: 2.75rem;
+        font-size: 0.8rem;
+        letter-spacing: 0.05em;
+        border-radius: 100px;
+    }
+}
